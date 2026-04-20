@@ -45,6 +45,8 @@ This bug bounty program is focused on KiteAI’s smart contracts and production 
 
 Source: https://docs.gokite.ai/kite-chain/3-developing/smart-contracts-list
 
+All addresses listed in the above resource can be inspected and downloaded from [the Kite AI block explorer kitescan.ai](https://kitescan.ai).
+
 ### Websites and Apps in Scope
 
 - All production properties under [.gokite.ai](https://gokite.ai/)
